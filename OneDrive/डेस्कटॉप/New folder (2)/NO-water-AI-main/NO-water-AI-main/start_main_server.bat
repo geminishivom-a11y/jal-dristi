@@ -1,0 +1,9 @@
+@echo off
+echo Installing dependencies...
+pip install -r requirements.txt
+
+echo Ensuring TLS certificates exist...
+python generate_cert.py
+
+echo Starting main backend server...
+python main.py
